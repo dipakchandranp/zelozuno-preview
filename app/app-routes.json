@@ -30,7 +30,7 @@
     {
       "path": "/games/swap/",
       "ready": true,
-      "previewOnly": true
+      "previewOnly": false
     },
     {
       "path": "/blog/",
